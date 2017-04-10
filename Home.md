@@ -1,5 +1,5 @@
 Welcome to the raspberryPi wiki!
 
-# use " cyber duck " for file transfers.
+## use " cyber duck " for file transfers.
 
-# try a custom node if circumstance permits. 
+## try a custom node if circumstance permits. 
